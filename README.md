@@ -1,16 +1,20 @@
-## Hi there 👋
+# Halo, saya Pocomars 👋
 
-<!--
-**pocomars/pocomars** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ini halaman ringkas untuk melihat proyek pilihan saya di GitHub.
 
-Here are some ideas to get you started:
+## Proyek pilihan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [OEE Monitor](https://github.com/pocomars/oee-monitor)
+
+Aplikasi web untuk pencatatan hasil produksi dan pemantauan mesin per shift.
+
+- Input operator untuk jumlah produk OK dan NG.
+- Pantauan status dan target produksi secara Live.
+- Pencatatan downtime dan laporan OEE.
+- Ekspor laporan ke Excel dan PDF.
+
+**Teknologi:** JavaScript, Node.js, Express, PostgreSQL.
+
+## Lihat juga
+
+Semua proyek publik ada di [halaman repositori saya](https://github.com/pocomars?tab=repositories).
